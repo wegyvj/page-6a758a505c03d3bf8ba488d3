@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ae79f63da1229b59d335c8c4",
+  "owner": "wegyvj",
+  "repo": "page-6a758a505c03d3bf8ba488d3",
+  "title": "千速喵(TSmeow)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6a758a505c03d3bf8ba488d3",
+      "a": "千速喵(TSmeow)",
+      "b": "2027官方最新地址导航",
+      "entity": "千速喵(TSmeow)",
+      "brand": "千速喵(TSmeow)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "37f2ae522787415a95ab65c78fc4ea9aeb33b88e27f58b53921a1d4712571396",
+      "content": {
+        "primary_entity": "千速喵(TSmeow)",
+        "keyword1": "千速喵(TSmeow)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端，订阅导入方式各有不同。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "按设备需求对比套餐，订阅导入后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺手",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比展开，支持 Windows、macOS、Android、iOS 等常见客户端接入，按在线设备数与月流量挑选基础版、旗舰版或团队版，年付方案在月付价格上更省。",
+          "AI_FEATURES_INTRO": "从设备数量、流量档位和订阅周期三个角度挑套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备，旗舰版 5 台，团队版 20 台，按常用终端数量选。",
+          "AI_FEATURE_TEXT_2": "三档月流量依次为 100GB、300GB 和 1000GB，按流媒体与游戏用量选。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，旗舰版年付 ¥350 还含 IPLC 专线与优先工单。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配",
+          "AI_FEATURE_TITLE_3": "按月付或年付订阅",
+          "AI_GUIDE_INTRO": "先定设备与套餐，再依照客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成千速喵配置",
+          "AI_HERO_INTRO": "千速喵(TSmeow)为跨境访问提供多档套餐，覆盖基础流媒体到 IPLC 专线游戏加速，按设备数量与月流量选择基础版、旗舰版或团队版，订阅后配合常见客户端即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐任选，连接更顺手",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "年付订阅比月付更划算",
+          "AI_PLANS_INTRO": "基础版 ¥15/月 含 100GB 与 3 台设备；旗舰版 ¥35/月 含 300GB、5 台设备与 IPLC 专线；团队版 ¥85/月 含 1000GB 与 20 台设备。按年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "先明确常用设备数量与月均流量，在基础版、旗舰版、团队版之间圈定范围。",
+          "AI_STEP_TEXT_2": "查看所选版本的适配要求，确认设备系统与客户端类型是否匹配。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅，完成设备上的配置与连接。",
+          "AI_STEP_TITLE_1": "确定设备与套餐",
+          "AI_STEP_TITLE_2": "查看版本适配要求",
+          "AI_STEP_TITLE_3": "导入订阅并配置客户端",
+          "AI_VISUAL_TITLE": "千速喵多端套餐配置",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版 300GB、5 台设备并含 IPLC 专线；团队版 1000GB、20 台设备，支持企业定制路由与专属客户经理。",
+          "AI_FAQ_ANSWER_2": "旗舰版与团队版覆盖原生流媒体解锁节点，基础版以普通线路节点池为主，可满足日常浏览与基础流媒体播放。",
+          "AI_FAQ_ANSWER_3": "Windows、macOS、Android、iOS 及 OpenWrt 路由器均有对应客户端方案，按设备平台安装并导入订阅即可使用。",
+          "AI_FAQ_ANSWER_4": "按年付价格分别为基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付更划算，适合长期使用的用户。",
+          "AI_FAQ_ANSWER_5": "普通节点池适合日常浏览与流媒体，IPLC 专线对游戏加速和低延迟需求更友好，可按用途选择包含专线的旗舰版或团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与计费周期。",
+          "AI_FAQ_QUESTION_1": "三个套餐在流量和设备数量上有什么区别？",
+          "AI_FAQ_QUESTION_2": "流媒体解锁在哪个套餐里支持？",
+          "AI_FAQ_QUESTION_3": "千速喵支持哪些设备客户端？",
+          "AI_FAQ_QUESTION_4": "按年付是否比按月付更优惠？",
+          "AI_FAQ_QUESTION_5": "IPLC 专线适合什么使用场景？",
+          "AI_FAQ_TITLE": "常见使用问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "aaffh.cn",
+    "host": "aaffh.cn"
+  },
+  "file_hashes": {
+    "index.html": "dd954739d41eb802f4bd860428445a9b3f9126d6c7f8e01d7d506beec6bfe6b6",
+    "sitemap.xml": "a7353ed9ddf100abd441ff67715f14d8bcc67323f157f75836a23cd3cb0017e5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d975ab8dcb464d3cf3df9fafc4e7c1fd2b02dfc681b8c64d74d20bfa72d1fe1b",
+    "robots.txt": "bf64ce72220dd5f007b89c0b0d91ce8040be373b58bb47f627b4d00c008cea55",
+    "64d7880ae544b3c2550a0b4012478bae.txt": "76e4f440a68ebdd18215c0634657377416c89e16395a29aed94773d405b60f10"
+  },
+  "revision": "06c34d38e455b7849f2dfdc468aa3e2818999072abc8035fd1c9ab07137ce29b"
+}
